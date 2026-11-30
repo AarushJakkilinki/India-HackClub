@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #faf8f5;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(180deg, #fff5e8 0%, #faf8f5 100%);
+  border-bottom: 3px solid #ff9933;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  color: #1a2b5c;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: #475569;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.8rem;
+  background-color: #ff9933;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background-color: #e6821c;
+}
+
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+.section h2 {
+  font-size: 2rem;
+  text-align: center;
+  color: #1a2b5c;
+  margin-bottom: 2rem;
+}
+
+.about-text {
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 1.05rem;
+  color: #475569;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #138808;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.region {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #e07000;
+  margin-bottom: 0.5rem;
+}
+
+.card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.6rem;
+  color: #1a2b5c;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.stat-box {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-bottom: 4px solid #ff9933;
+  border-radius: 8px;
+  padding: 2rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.stat-box h3 {
+  font-size: 2.5rem;
+  color: #138808;
+  margin-bottom: 0.4rem;
+}
+
+.stat-box p {
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
