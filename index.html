@@ -8,9 +8,18 @@
 </head>
 <body>
 
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#places">Places</a>
+        <a href="#facts">Facts</a>
+        <div id="clock"></div>
+    </nav>
+
   <header class="hero">
     <div class="hero-content">
       <h1>Dive Into India</h1>
+      <img src="https://static.vecteezy.com/system/resources/previews/060/600/784/large_2x/waving-india-flag-in-smooth-shiny-fabric-saffron-white-and-green-with-ashoka-chakra-in-high-quality-3d-free-photo.jpg" alt="India-Flag" class="india-img">
       <p>Explore thousands of years of history, vibrant traditions, diverse landscapes, and iconic landmarks.</p>
       <a href="#places" class="btn">Explore Places</a>
     </div>
@@ -91,6 +100,15 @@
   <footer>
     <p>Fun Fact: India has the largest population in the world and is demonstrating rapid growth.</p>
   </footer>
+
+
+  <script>
+    function updateClock() {
+        document.getElementById('clock').textContent = new Date().toLocaleTimeString();
+    }
+    updateClock();
+    setInterval(updateClock,1000);
+  </script>
 
 </body>
 </html>
